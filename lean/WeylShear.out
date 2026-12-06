@@ -1,0 +1,31 @@
+leanrun: compiling lean/WeylShear.lean
+lean/WeylShear.lean:71:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+lean/WeylShear.lean:126:10: warning: This simp argument is unused:
+  Nat.descFactorial_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/WeylShear.lean:124:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/WeylShear.lean:260:4: warning: Unused tactic linter: `push_cast at hc h0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/WeylShear.lean:273:4: warning: Unused tactic linter: `push_cast at h0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'WeylShear.supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylShear.g_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylShear.b_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylShear.a_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylShear.shear_x1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylShear.shear_x0' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

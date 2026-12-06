@@ -1,0 +1,4 @@
+leanrun: compiling lean/ResidueTrace.lean
+'ResidueTrace.fall_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidueTrace.trace_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

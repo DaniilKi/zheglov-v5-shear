@@ -1,0 +1,5 @@
+leanrun: compiling lean/ShearScalar.lean
+'ShearScalar.scalar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearScalar.scalar_const_of_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShearScalar.scalar_varies' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
